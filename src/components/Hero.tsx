@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowRight, Github } from 'lucide-react';
+import { ArrowRight, Github, FileText } from 'lucide-react';
 
 const LANGS = ['TypeScript', 'Python', 'Rust', 'Go'];
 
@@ -40,7 +40,7 @@ export default function Hero() {
           variants={item}
           className="mt-5 max-w-2xl font-display text-xl font-medium text-slate-200 sm:text-2xl"
         >
-          Software &amp; AI Engineer building{' '}
+          Senior Software &amp; AI Engineer building{' '}
           <span className="accent-text">multi-agent AI systems</span>,{' '}
           <span className="accent-text">trading &amp; market-data infrastructure</span>, and{' '}
           <span className="accent-text">multi-tenant SaaS platforms</span>.
@@ -67,6 +67,14 @@ export default function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-white/10 px-6 py-3 text-sm font-semibold text-slate-200 transition-colors hover:border-accent/50 hover:text-white"
           >
             <Github size={16} /> GitHub
+          </a>
+          <a
+            href={`${import.meta.env.BASE_URL}resume.pdf`}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-full border border-white/10 px-6 py-3 text-sm font-semibold text-slate-200 transition-colors hover:border-accent/50 hover:text-white"
+          >
+            <FileText size={16} /> Résumé
           </a>
         </motion.div>
 
